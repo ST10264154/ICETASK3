@@ -1,0 +1,5 @@
+C:\Users\whitb\OneDrive\Desktop\Csharp\Queues\Queues\obj\Debug\net8.0\Queues.csproj.AssemblyReference.cache
+C:\Users\whitb\OneDrive\Desktop\Csharp\Queues\Queues\obj\Debug\net8.0\Queues.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\whitb\OneDrive\Desktop\Csharp\Queues\Queues\obj\Debug\net8.0\Queues.AssemblyInfoInputs.cache
+C:\Users\whitb\OneDrive\Desktop\Csharp\Queues\Queues\obj\Debug\net8.0\Queues.AssemblyInfo.cs
+C:\Users\whitb\OneDrive\Desktop\Csharp\Queues\Queues\obj\Debug\net8.0\Queues.csproj.CoreCompileInputs.cache
